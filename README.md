@@ -9,6 +9,7 @@ A practical field guide for designing, securing, automating, monitoring, and rec
 
 | Goal | Recommended entry point |
 | --- | --- |
+| Run a repeatable security assessment | [Active Directory Security Assessment Toolkit](https://github.com/mohamedmahersaid/Active-Directory-Security-Assessment-Toolkit) |
 | Build a safe practice environment | [Lab playbook](docs/runbooks/lab-playbook.md) |
 | Understand the architecture | [AD architecture](architecture/ad-architecture.md) and [forest design](trust-and-forest/forest-design.md) |
 | Harden the environment | [Security hardening guide](Active%20Directory%20Security%20Guide/Active%20Directory%20Security%20Hardening%20Guide%20.md) |
